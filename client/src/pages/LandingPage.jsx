@@ -13,7 +13,7 @@ function LandingPage() {
     const { user, loading, logout } = useAuth();
 
     const handleLogin = () => {
-        window.location.href = "http://localhost:5000/api/auth/github";
+        window.location.href = "/api/auth/github";
     };
 
     const handleLogout = async () => {
